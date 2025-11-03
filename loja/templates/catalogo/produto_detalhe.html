@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% load dinheiro %}
+{% block title %}Detalhe do Produto{% endblock %}
+{% block content %}
+  <article>
+    <h1>{{ produto.nome }}</h1>
+    <p>{{ produto.descricao }}</p>
+    <p><strong>Preço:</strong> {{ produto.preco_venda|brl }}</p>
+    <p><strong>Categoria:</strong> {{ produto.categoria.nome }}</p>
+  </article>
+  <p><a href="{% url 'produto_lista' %}">Voltar</a></p>
+{% endblock %}

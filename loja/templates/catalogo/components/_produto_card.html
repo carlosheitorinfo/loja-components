@@ -1,0 +1,6 @@
+{% load dinheiro %}
+<article class="produto-card">
+  <h3><a href="{% url 'produto_detalhe' produto.pk %}">{{ produto.nome }}</a></h3>
+  <p class="preco">{{ produto.preco_venda|brl }}</p>
+  <p class="categoria">{{ produto.categoria.nome }}</p>
+</article>
